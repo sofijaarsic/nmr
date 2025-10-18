@@ -1,0 +1,42 @@
+{
+  "expo": {
+    "name": "notes-app-client",
+    "slug": "notes-app-client",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#ffffff"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "infoPlist": {
+        "NSCameraUsageDescription": "Aplikaciji je potreban pristup kameri.",
+        "NSPhotoLibraryUsageDescription": "Aplikaciji je potreban pristup galeriji.",
+        "NSPhotoLibraryAddUsageDescription": "Aplikaciji je potreban pristup za čuvanje fotografija.",
+        "ITSAppUsesNonExemptEncryption": false
+      },
+      "bundleIdentifier": "com.sofijaarsic.notesappalient"
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#ffffff"
+      },
+      "edgeToEdgeEnabled": true,
+      "package": "com.sofijaarsic.notesappalient"
+    },
+    "web": {
+      "favicon": "./assets/favicon.png"
+    },
+    "extra": {
+      "eas": {
+        "projectId": "c5f92b26-6897-4496-8293-12d197ab0c00"
+      }
+    }
+  }
+}
